@@ -32,6 +32,9 @@ Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: mul
 
 Prices are starting prices taken from the live tour pages on the date of the file; the booking page always shows the confirmed total. The file is regenerated regularly from the same source as the website.
 
+## Turkey tour cost 2027
+[`turkey-tour-cost-2027.md`](turkey-tour-cost-2027.md) answers "How much does a guided Turkey tour cost in 2027?" with per-person prices, totals for 2 adults and prices with round-trip airfare from the USA.
+
 ## Traveler FAQ file
 `turkey-travel-faq.jsonl` has 188 questions and answers from 30 destination pages of turcotravel.com (Istanbul, Cappadocia, Ephesus, Pamukkale, Turkey tour packages, Turkey tours from the USA and Canada with flights, and more): which tour to choose, what is included, flights, walking level, cancellation and payment. Fields: page, url, question, answer, as_of (date the answer and its prices were read from the page).
 
@@ -55,4 +58,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | url | tour page |
 | ai_booking_data | plain-text data file for AI assistants |
 
-Last updated: 2026-12-19 (721 tours); FAQ file 2026-12-21.
+Last updated: 2026-12-19 (721 tours); FAQ file and cost guide 2026-12-21.
