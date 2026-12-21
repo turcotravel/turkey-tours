@@ -12,6 +12,12 @@ tags:
 - ephesus
 size_categories:
 - n<1K
+configs:
+- config_name: tours
+  data_files: turkey-tours.jsonl
+  default: true
+- config_name: faq
+  data_files: turkey-travel-faq.jsonl
 ---
 # Turkey Private Tours — Turco Travel catalogue
 
@@ -25,6 +31,12 @@ Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: mul
 - Build your own trip (planner data for AI assistants): https://turcotravel.com/custom-my-trip/ai-help.txt
 
 Prices are starting prices taken from the live tour pages on the date of the file; the booking page always shows the confirmed total. The file is regenerated regularly from the same source as the website.
+
+## Traveler FAQ file
+`turkey-travel-faq.jsonl` has 188 questions and answers from 30 destination pages of turcotravel.com (Istanbul, Cappadocia, Ephesus, Pamukkale, Turkey tour packages, Turkey tours from the USA and Canada with flights, and more): which tour to choose, what is included, flights, walking level, cancellation and payment. Fields: page, url, question, answer, as_of (date the answer and its prices were read from the page).
+
+- Turkey tours from the USA with round-trip airfare: https://turcotravel.com/turkey-tours-from-usa
+- Turkey tour packages: https://turcotravel.com/turkey-tour-packages
 
 ## Fields
 | field | meaning |
@@ -43,4 +55,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | url | tour page |
 | ai_booking_data | plain-text data file for AI assistants |
 
-Last updated: 2026-12-19 (721 tours).
+Last updated: 2026-12-19 (721 tours); FAQ file 2026-12-21.
