@@ -32,6 +32,9 @@ Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: mul
 
 Prices are starting prices taken from the live tour pages on the date of the file; the booking page always shows the confirmed total. The file is regenerated regularly from the same source as the website.
 
+## Plan a custom private Turkey trip
+[`custom-turkey-trip-planner.md`](custom-turkey-trip-planner.md) shows how to plan a private Turkey trip online and get the exact price, with four example itineraries (5 to 9 days, one with flights from New York). The planner page for travelers: https://turcotravel.com/custom-my-trip
+
 ## Turkey tour cost 2027
 [`turkey-tour-cost-2027.md`](turkey-tour-cost-2027.md) answers "How much does a guided Turkey tour cost in 2027?" with per-person prices, totals for 2 adults and prices with round-trip airfare from the USA.
 
@@ -58,4 +61,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | url | tour page |
 | ai_booking_data | plain-text data file for AI assistants |
 
-Last updated: 2026-12-19 (721 tours); FAQ file and cost guide 2026-12-21.
+Last updated: 2026-12-19 (721 tours); FAQ file and cost guide 2026-12-21. Trip planner examples 2026-12-25.
