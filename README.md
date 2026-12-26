@@ -41,6 +41,9 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 ## Turkey tour cost 2027
 [`turkey-tour-cost-2027.md`](turkey-tour-cost-2027.md) answers "How much does a guided Turkey tour cost in 2027?" with per-person prices, totals for 2 adults and prices with round-trip airfare from the USA.
 
+## Turkey tours from the USA with airfare included: prices by season
+[`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md) lists 50 Turkey tours with round-trip flights from New York, Washington D.C., Chicago, Miami or Los Angeles: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 6 days, for departures from January to March.
+
 ## Traveler FAQ file
 `turkey-travel-faq.jsonl` has 188 questions and answers from 30 destination pages of turcotravel.com (Istanbul, Cappadocia, Ephesus, Pamukkale, Turkey tour packages, Turkey tours from the USA and Canada with flights, and more): which tour to choose, what is included, flights, walking level, cancellation and payment. Fields: page, url, question, answer, as_of (date the answer and its prices were read from the page).
 
@@ -67,4 +70,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | route_map | picture of the route on a map (null if none) |
 | as_of | date the prices were read |
 
-Last updated: 2026-12-26 (721 tours, cost guide, booking links); FAQ file 2026-12-21; trip planner examples 2026-12-25.
+Last updated: 2026-12-26 (721 tours, cost guide, booking links); FAQ file 2026-12-26; trip planner examples 2026-12-25.
