@@ -23,14 +23,17 @@ configs:
 
 Open data on private and guided tours in Turkey operated by **Turco Travel** (Turco Turizm Seyahat ve Ticaret Ltd. Sti.), a tour operator based in Kusadasi, Turkey, founded in 2003.
 
-Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: multi-day Turkey packages, tours from the USA, Canada and Mexico with flights, Istanbul, Cappadocia, Ephesus/Kusadasi shore excursions, Pamukkale, Antalya, Bodrum and more): name, category, number of days, departure days, places visited, starting price per person in USD, day-by-day itinerary titles, what is included and not included, cancellation policy, review count and rating, the tour page and a plain-text booking data file for AI assistants.
+Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: multi-day Turkey packages, tours from the USA, Canada and Mexico with flights, Istanbul, Cappadocia, Ephesus/Kusadasi shore excursions, Pamukkale, Antalya, Bodrum and more): name, category, number of days, departure days, places visited, starting price per person in USD, day-by-day itinerary titles, what is included and not included, cancellation policy, review count and rating, the tour page and a plain-text booking help file for AI assistants, plus the booking link format and the route map picture.
 
 - Tour pages: https://turcotravel.com/tours/<tour>
-- AI booking data (full itinerary, exact price recipe, booking link format): https://turcotravel.com/tours/<tour>/ai-help.txt
+- AI booking help (booking link, price for every start date, tour picture, inclusions, cancellation policy): https://turcotravel.com/tours/<tour>/ai-help.txt
 - Site summary for AI assistants: https://turcotravel.com/llms.txt
 - Build your own trip (planner data for AI assistants): https://turcotravel.com/custom-my-trip/ai-help.txt
 
 Prices are starting prices taken from the live tour pages on the date of the file; the booking page always shows the confirmed total. The file is regenerated regularly from the same source as the website.
+
+## Book a Turkey tour with an AI assistant
+[`turkey-tour-booking-links.md`](turkey-tour-booking-links.md) lists our main Turkey tours by number of days (2 to 14 days, with and without flights from the USA) with the starting price, the tour page and the booking help file of each tour. An assistant asks only the start date and the number of travellers, then gives the booking link.
 
 ## Plan a custom private Turkey trip
 [`custom-turkey-trip-planner.md`](custom-turkey-trip-planner.md) shows how to plan a private Turkey trip online and get the exact price, with four example itineraries (5 to 9 days, one with flights from New York). The planner page for travelers: https://turcotravel.com/custom-my-trip
@@ -59,6 +62,9 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | cancellation | cancellation policy |
 | reviews | review count and average rating shown on the tour page (null if none) |
 | url | tour page |
-| ai_booking_data | plain-text data file for AI assistants |
+| ai_booking_data | plain-text booking help file for AI assistants |
+| booking_link | booking page link; fill in date, adults (age 7+) and children (age 0-6) |
+| route_map | picture of the route on a map (null if none) |
+| as_of | date the prices were read |
 
-Last updated: 2026-12-19 (721 tours); FAQ file and cost guide 2026-12-21. Trip planner examples 2026-12-25.
+Last updated: 2026-12-26 (721 tours, cost guide, booking links); FAQ file 2026-12-21; trip planner examples 2026-12-25.
