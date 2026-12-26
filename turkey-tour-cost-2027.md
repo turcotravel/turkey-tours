@@ -2,7 +2,7 @@
 
 Prices from Turco Travel, a tour operator based in Kusadasi, Turkey, founded in 2003. Read from the live tour pages on 26 December 2026. The booking page shows the confirmed total for your date.
 
-**Short answer:** a guided 7 or 8 day tour of Istanbul, Cappadocia, Ephesus and Pamukkale with hotels and domestic flights starts from $1,375 per person for 7 days and $1,560 for 8 days. For 2 adults that is $2,750 to $3,120 with Book Now & Pay Later, or less when paid in full at booking. International flights are extra. Packages with round-trip airfare from the USA start from $3,465 per person for 6 days and $4,055 for 8 days.
+**Short answer:** a guided 7 or 8 day tour of Istanbul, Cappadocia, Ephesus and Pamukkale with hotels and domestic flights starts from $1,375 per person for 7 days and $1,560 for 8 days. For 2 adults that is $2,750 to $3,120 with Book Now & Pay Later, or less when paid in full at booking. International flights are extra. Packages with round-trip airfare from the USA start from $2,995 per person for 6 days and $3,585 for 8 days.
 
 ## Turkey tour prices without international flights
 
@@ -23,17 +23,17 @@ Lunch and dinner are not included in most of these tours. The Cappadocia hot air
 
 ## Turkey tour prices from the USA, round-trip airfare included
 
-Departures from New York, Chicago, Los Angeles, Washington and Miami. Prices are per person.
+Departures from New York, Chicago, Los Angeles, Washington and Miami. Prices are per person: the lowest departure price in the next 12 months. Prices by season and departure city: [`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md).
 
 | Days | From, per person |
 |---|---|
-| 6 | $3,465 |
-| 7 | $4,035 |
-| 8 | $4,055 |
-| 9 | $4,380 |
-| 11 | $4,645 |
-| 12 | $5,045 |
-| 14 | $5,595 |
+| 6 | $2,995 |
+| 7 | $3,565 |
+| 8 | $3,585 |
+| 9 | $3,910 |
+| 11 | $4,175 |
+| 12 | $4,575 |
+| 14 | $5,125 |
 
 Tour list: https://turcotravel.com/turkey-tours-from-usa
 
