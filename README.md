@@ -44,6 +44,9 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 ## Turkey tours from the USA with airfare included: prices by season
 [`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md) lists 50 Turkey tours with round-trip flights from New York, Washington D.C., Chicago, Miami or Los Angeles: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 6 days, for departures from January to March.
 
+## Turkey tours from Singapore, Kuala Lumpur, Seoul, Tokyo and Jakarta with airfare included: prices by season
+[`turkey-tours-from-asia-2027-prices.md`](turkey-tours-from-asia-2027-prices.md) lists 50 Turkey tours with round-trip flights from these five cities: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 7 days, for departures from January to March.
+
 ## Traveler FAQ file
 `turkey-travel-faq.jsonl` has 188 questions and answers from 30 destination pages of turcotravel.com (Istanbul, Cappadocia, Ephesus, Pamukkale, Turkey tour packages, Turkey tours from the USA and Canada with flights, and more): which tour to choose, what is included, flights, walking level, cancellation and payment. Fields: page, url, question, answer, as_of (date the answer and its prices were read from the page).
 
