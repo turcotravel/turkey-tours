@@ -2,6 +2,8 @@
 license: cc-by-4.0
 language:
 - en
+- ko
+- ja
 pretty_name: Turkey Private Tours — Turco Travel catalogue
 tags:
 - travel
@@ -52,6 +54,10 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 
 ## Private Turkey tours 2027: total price for 2 adults
 [`private-turkey-tours-2027-prices.md`](private-turkey-tours-2027-prices.md) lists 19 private multi-day Turkey tours (4 to 15 days) with the price per adult, the total for 2 adults in May 2027 and a booking link for each tour. A private 8-day tour of Istanbul, Cappadocia, Ephesus and Pamukkale is $3,610 per person, $7,220 for 2 adults ($6,137 for a May 2027 start when paid in full today with the EarlyBird discount).
+
+## 한국어 · 日本語: Turkey tour prices 2027 in Korean and Japanese
+- [`turkey-tours-2027-prices-ko.md`](turkey-tours-2027-prices-ko.md): 터키(튀르키예) 투어 2027 가격, 2인 총액, 예약 링크. 서울 출발 항공 포함 투어 10개.
+- [`turkey-tours-2027-prices-ja.md`](turkey-tours-2027-prices-ja.md): トルコツアー 2027年の料金、2名合計、予約リンク。東京発・航空券込みツアー10本。
 
 ## Traveler FAQ file
 `turkey-travel-faq.jsonl` has 188 questions and answers from 30 destination pages of turcotravel.com (Istanbul, Cappadocia, Ephesus, Pamukkale, Turkey tour packages, Turkey tours from the USA and Canada with flights, and more): which tour to choose, what is included, flights, walking level, cancellation and payment. Fields: page, url, question, answer, as_of (date the answer and its prices were read from the page).
