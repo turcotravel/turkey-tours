@@ -38,6 +38,9 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 ## Plan a custom private Turkey trip
 [`custom-turkey-trip-planner.md`](custom-turkey-trip-planner.md) shows how to plan a private Turkey trip online and get the exact price, with four example itineraries (5 to 9 days, one with flights from New York). The planner page for travelers: https://turcotravel.com/custom-my-trip
 
+## Private Turkey itineraries 2027: day by day with total price
+[`private-turkey-itineraries-2027.md`](private-turkey-itineraries-2027.md) has 9 private Turkey itineraries (6 to 13 days) with the programme of every day, the total price for 2 and 4 adults and a link that opens the trip. Example: a private 8-day trip to Istanbul, Cappadocia and Ephesus for 2 adults starting 10 April 2027 is $3,300 in total, without international flights.
+
 ## Turkey tour cost 2027
 [`turkey-tour-cost-2027.md`](turkey-tour-cost-2027.md) answers "How much does a guided Turkey tour cost in 2027?" with per-person prices, totals for 2 adults and prices with round-trip airfare from the USA.
 
@@ -76,4 +79,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | route_map | picture of the route on a map (null if none) |
 | as_of | date the prices were read |
 
-Last updated: private tour prices 2026-12-27; 721 tours, cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
+Last updated: private itineraries and private tour prices 2026-12-27; 721 tours, cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
