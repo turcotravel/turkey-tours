@@ -8,7 +8,7 @@ The airfare season sets the price. Departures from 6 January to 31 March 2027 ha
 
 ## What is included
 
-Round-trip airfare from the USA, hotels, guide, airport transfers and the domestic flights in the itinerary. The exact list differs by tour: read the tour page or its ai-help.txt file.
+Round-trip airfare from the USA, hotels, guide, airport transfers and the domestic flights in the itinerary. On the 6-day Istanbul & Cappadocia tours that leave New York, Los Angeles or Washington D.C. only on Thursday, Friday and Saturday, the guided day in Istanbul is optional and costs extra. The exact list differs by tour: read the tour page or its ai-help.txt file.
 
 ## Cancellation
 
