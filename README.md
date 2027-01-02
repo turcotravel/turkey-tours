@@ -50,7 +50,7 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 [`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md) lists 58 Turkey tours with round-trip flights from New York, Washington D.C., Chicago, Miami, Los Angeles, San Francisco, Houston, Atlanta or Dallas: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 6 days, for departures from January to March.
 
 ## Turkey tours from Singapore, Kuala Lumpur, Seoul, Tokyo and Jakarta with airfare included: prices by season
-[`turkey-tours-from-asia-2027-prices.md`](turkey-tours-from-asia-2027-prices.md) lists 50 Turkey tours with round-trip flights from these five cities: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 7 days, for departures from January to March.
+[`turkey-tours-from-asia-2027-prices.md`](turkey-tours-from-asia-2027-prices.md) lists 50 Turkey tours with round-trip flights from these five cities: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 7 days from Singapore, Kuala Lumpur or Jakarta, for departures from January to March; from Seoul it is $3,060 and from Tokyo $4,010, for departures in November and early December.
 
 ## Private Turkey tours 2027: total price for 2 adults
 [`private-turkey-tours-2027-prices.md`](private-turkey-tours-2027-prices.md) lists 19 private multi-day Turkey tours (4 to 15 days) with the price per adult, the total for 2 adults in May 2027 and a booking link for each tour. A private 8-day tour of Istanbul, Cappadocia, Ephesus and Pamukkale is $3,610 per person, $7,220 for 2 adults ($6,137 for a May 2027 start when paid in full today with the EarlyBird discount).
@@ -86,4 +86,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | route_map | picture of the route on a map (null if none) |
 | as_of | date the prices were read |
 
-Last updated: private itineraries and private tour prices 2026-12-27; 790 tours and tours from the USA 2027-01-02; cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
+Last updated: private itineraries and private tour prices 2026-12-27; 790 tours, tours from the USA and Asia, Korean and Japanese price files 2027-01-02; cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
