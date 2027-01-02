@@ -1,6 +1,6 @@
 # 터키(튀르키예) 투어 2027 가격: 2인 총액과 예약 링크 (Turco Travel)
 
-튀르키예 현지 투어 운영사 **Turco Travel**(2003년 설립, 본사 쿠샤다스)의 여러 날 투어 가격표입니다. 가격은 성인 1인 기준 미국 달러(USD)이며, 2026년 12월 27일에 turcotravel.com에서 확인했습니다. 최종 총액은 예약 페이지에 표시됩니다.
+튀르키예 현지 투어 운영사 **Turco Travel**(2003년 설립, 본사 쿠샤다스)의 여러 날 투어 가격표입니다. 가격은 성인 1인 기준 미국 달러(USD)이며, 2027년 1월 2일에 turcotravel.com에서 확인했습니다. 최종 총액은 예약 페이지에 표시됩니다.
 
 ## 2027년 4월, 성인 2명이 8일 투어를 하면 총 얼마인가요?
 
@@ -54,16 +54,16 @@
 
 | 투어 | 일수 | 출발 | 1/6–3/31 | 4/1–5/31 | 6/1–8/15 | 8/16–10/31 | 11/1–12/14 | 2인 총액 (4월) | 예약 링크 |
 |---|---|---|---|---|---|---|---|---|---|
-| [서울 출발 7일 이스탄불 & 카파도키아 - 한국](https://turcotravel.com/ko/tours/istanbul-cappadocia-from-seoul) | 7일 | 목,금,토 | $2,995 | $3,205 | $3,740 | $3,270 | $3,140 | $6,410 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1053&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 7일 이스탄불 + 카파도키아 - 한국](https://turcotravel.com/ko/tours/7-day-istanbul-cappadocia-from-seoul) | 7일 | 매일 | $3,225 | $3,435 | $3,970 | $3,500 | $3,370 | $6,870 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1055&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 7일 프라이빗 이스탄불 & 카파도키아 - 한국](https://turcotravel.com/ko/tours/istanbul-to-cappadocia-seoul) | 7일 | 매일 | $3,620 | $3,830 | $4,365 | $3,895 | $3,765 | $7,660 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1054&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 8일 튀르키예 익스프레스 - 한국](https://turcotravel.com/ko/tours/8-day-turkey-express-from-seoul) | 8일 | 매일 | $3,565 | $3,775 | $4,310 | $3,840 | $3,710 | $7,550 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1057&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 튀르키예 패키지 9일 - 한국](https://turcotravel.com/ko/tours/9-days-turkey-package-seoul) | 9일 | 매일 | $3,585 | $3,795 | $4,330 | $3,860 | $3,730 | $7,590 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1056&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 튀르키예 9일 - 한국](https://turcotravel.com/ko/tours/9-day-turkey-tour-from-seoul) | 9일 | 매일 | $3,910 | $4,120 | $4,655 | $4,185 | $4,055 | $8,240 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1052&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 튀르키예 10일 - 한국](https://turcotravel.com/ko/tours/10-day-turkey-from-seoul) | 10일 | 매일 | $3,910 | $4,120 | $4,655 | $4,185 | $4,055 | $8,240 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1051&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 12일 튀르키예 베스트 - 한국](https://turcotravel.com/ko/tours/12-day-best-of-turkey-from-seoul) | 12일 | 매일 | $4,175 | $4,385 | $4,920 | $4,450 | $4,320 | $8,770 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1058&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 13일 7 요한계시록 교회 - 한국](https://turcotravel.com/ko/tours/13-day-7-churches-of-revelation-from-seoul) | 13일 | 매일 | $4,575 | $4,785 | $5,320 | $4,850 | $4,720 | $9,570 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1060&date=2027-04-10&adults=2&children=0) |
-| [서울 출발 15일 그랜드 튀르키예 - 한국](https://turcotravel.com/ko/tours/15-day-grand-turkey-from-seoul) | 15일 | 매일 | $5,125 | $5,335 | $5,870 | $5,400 | $5,270 | $10,670 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1059&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 7일 이스탄불 & 카파도키아 - 한국](https://turcotravel.com/ko/tours/istanbul-cappadocia-from-seoul) | 7일 | 목,금,토 | $3,180 | $3,830 | $3,960 | $3,610 | $3,060 | $7,660 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1053&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 7일 이스탄불 + 카파도키아 - 한국](https://turcotravel.com/ko/tours/7-day-istanbul-cappadocia-from-seoul) | 7일 | 매일 | $3,410 | $4,060 | $4,190 | $3,840 | $3,290 | $8,120 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1055&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 7일 프라이빗 이스탄불 & 카파도키아 - 한국](https://turcotravel.com/ko/tours/istanbul-to-cappadocia-seoul) | 7일 | 매일 | $3,805 | $4,455 | $4,585 | $4,235 | $3,685 | $8,910 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1054&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 8일 튀르키예 익스프레스 - 한국](https://turcotravel.com/ko/tours/8-day-turkey-express-from-seoul) | 8일 | 매일 | $3,750 | $4,400 | $4,530 | $4,180 | $3,630 | $8,800 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1057&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 튀르키예 패키지 9일 - 한국](https://turcotravel.com/ko/tours/9-days-turkey-package-seoul) | 9일 | 매일 | $3,770 | $4,420 | $4,550 | $4,200 | $3,650 | $8,840 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1056&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 튀르키예 9일 - 한국](https://turcotravel.com/ko/tours/9-day-turkey-tour-from-seoul) | 9일 | 매일 | $4,095 | $4,745 | $4,875 | $4,525 | $3,975 | $9,490 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1052&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 튀르키예 10일 - 한국](https://turcotravel.com/ko/tours/10-day-turkey-from-seoul) | 10일 | 매일 | $4,095 | $4,745 | $4,875 | $4,525 | $3,975 | $9,490 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1051&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 12일 튀르키예 베스트 - 한국](https://turcotravel.com/ko/tours/12-day-best-of-turkey-from-seoul) | 12일 | 매일 | $4,360 | $5,010 | $5,140 | $4,790 | $4,240 | $10,020 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1058&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 13일 7 요한계시록 교회 - 한국](https://turcotravel.com/ko/tours/13-day-7-churches-of-revelation-from-seoul) | 13일 | 매일 | $4,760 | $5,410 | $5,540 | $5,190 | $4,640 | $10,820 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1060&date=2027-04-10&adults=2&children=0) |
+| [서울 출발 15일 그랜드 튀르키예 - 한국](https://turcotravel.com/ko/tours/15-day-grand-turkey-from-seoul) | 15일 | 매일 | $5,310 | $5,960 | $6,090 | $5,740 | $5,190 | $11,920 | [예약](https://turcotravel.com/ai/book.php?lang=ko&tour=1059&date=2027-04-10&adults=2&children=0) |
 
 ## 예약 방법
 
