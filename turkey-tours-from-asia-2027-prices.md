@@ -8,7 +8,7 @@ The airfare season sets the price. From Singapore, Kuala Lumpur and Jakarta, dep
 
 ## What is included
 
-Round-trip airfare from the departure country, hotels, guide and the domestic flights in the itinerary. The exact list differs by tour: read the tour page or its ai-help.txt file.
+Round-trip airfare from the departure country, hotels, guide and the domestic flights in the itinerary. On the 7-day Istanbul & Cappadocia tours that leave only on Thursday, Friday and Saturday, the guided day in Istanbul is optional and costs extra. The exact list differs by tour: read the tour page or its ai-help.txt file.
 
 ## Cancellation
 
