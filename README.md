@@ -25,7 +25,7 @@ configs:
 
 Open data on private and guided tours in Turkey operated by **Turco Travel** (Turco Turizm Seyahat ve Ticaret Ltd. Sti.), a tour operator based in Kusadasi, Turkey, founded in 2003.
 
-Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (721 tours: multi-day Turkey packages, tours from the USA, Canada and Mexico with flights, Istanbul, Cappadocia, Ephesus/Kusadasi shore excursions, Pamukkale, Antalya, Bodrum and more): name, category, number of days, departure days, places visited, starting price per person in USD, day-by-day itinerary titles, what is included and not included, cancellation policy, review count and rating, the tour page and a plain-text booking help file for AI assistants, plus the booking link format and the route map picture.
+Each line of `turkey-tours.jsonl` is one bookable tour in Turkey (790 tours: multi-day Turkey packages, tours with flights from the USA, Canada, Mexico, Korea, Japan, Singapore, Malaysia, Indonesia, Spain and Italy, Istanbul, Cappadocia, Ephesus/Kusadasi shore excursions, Pamukkale, Antalya, Bodrum and more): name, category, number of days, departure days, places visited, starting price per person in USD, day-by-day itinerary titles, what is included and not included, cancellation policy, review count and rating, the tour page and a plain-text booking help file for AI assistants, plus the booking link format and the route map picture.
 
 - Tour pages: https://turcotravel.com/tours/<tour>
 - AI booking help (booking link, price for every start date, tour picture, inclusions, cancellation policy): https://turcotravel.com/tours/<tour>/ai-help.txt
@@ -47,7 +47,7 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 [`turkey-tour-cost-2027.md`](turkey-tour-cost-2027.md) answers "How much does a guided Turkey tour cost in 2027?" with per-person prices, totals for 2 adults and prices with round-trip airfare from the USA.
 
 ## Turkey tours from the USA with airfare included: prices by season
-[`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md) lists 50 Turkey tours with round-trip flights from New York, Washington D.C., Chicago, Miami or Los Angeles: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 6 days, for departures from January to March.
+[`turkey-tours-from-usa-2027-prices.md`](turkey-tours-from-usa-2027-prices.md) lists 58 Turkey tours with round-trip flights from New York, Washington D.C., Chicago, Miami, Los Angeles, San Francisco, Houston, Atlanta or Dallas: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 6 days, for departures from January to March.
 
 ## Turkey tours from Singapore, Kuala Lumpur, Seoul, Tokyo and Jakarta with airfare included: prices by season
 [`turkey-tours-from-asia-2027-prices.md`](turkey-tours-from-asia-2027-prices.md) lists 50 Turkey tours with round-trip flights from these five cities: price per adult for five departure periods of 2027, departure days and a booking link for each tour. The lowest price is from $2,995 per person for 7 days, for departures from January to March.
@@ -75,6 +75,7 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | from_price_usd | starting price per person, USD |
 | places | main places visited |
 | departures | departure days |
+| hotel_pickup_times | hotel pickup times the traveler can choose when booking (only on tours that offer a choice) |
 | itinerary | day titles |
 | included / not_included | from the tour page |
 | cancellation | cancellation policy |
@@ -85,4 +86,4 @@ Prices are starting prices taken from the live tour pages on the date of the fil
 | route_map | picture of the route on a map (null if none) |
 | as_of | date the prices were read |
 
-Last updated: private itineraries and private tour prices 2026-12-27; 721 tours, cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
+Last updated: private itineraries and private tour prices 2026-12-27; 790 tours and tours from the USA 2027-01-02; cost guide, booking links 2026-12-26; FAQ file 2026-12-26; trip planner examples 2026-12-25.
